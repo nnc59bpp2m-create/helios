@@ -1,8 +1,8 @@
 {
-  "last_check": "2026-12-14T09:45:01.894129",
-  "last_commit": "a383346f2b36565b11d863bc3e6b34678655cb6e|chore: auto-save progress|2026-12-14 09:00:02 +0800",
-  "ci_status": "failure",
-  "health_score": 20,
+  "last_check": "2026-12-14T10:45:02.061726",
+  "last_commit": "f0ff8795f49f97430355826496ea508b522df6ad|chore: auto-save progress|2026-12-14 10:00:02 +0800",
+  "ci_status": "error",
+  "health_score": 35,
   "blocked_since": "2026-07-05T12:00:01.745799",
   "restart_count": 3
 }
